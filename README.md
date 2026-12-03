@@ -5,19 +5,23 @@
 </p>
 
 <p align="center">
-  <strong>Regional Technology Transformation Leader | AI Governance, Cloud, Cybersecurity, Resilience & AI-Native Systems</strong><br />
+  <strong>Regional Technology Transformation Leader | AI Governance, Cloud, Cybersecurity, Resilience &amp; AI-Native Systems</strong><br />
   Mexico City, Mexico • 15+ Years of Regional Technology Leadership • 16 LATAM Countries
 </p>
 
 <p align="center">
   <a href="https://github.com/jovfranco-tech/executive-ai-it-leadership-suite-showcase"><strong>Primary Executive Portfolio</strong></a> •
-  <a href="https://www.jovanfranco.com"><strong>Website & Executive Insights</strong></a> •
+  <a href="https://www.jovanfranco.com"><strong>Website &amp; Executive Insights</strong></a> •
+  <a href="https://www.jovanfranco.mx"><strong>Sitio MX</strong></a> •
   <a href="https://www.linkedin.com/in/jovan-franco-6467871b/"><strong>LinkedIn</strong></a>
 </p>
 
 ---
 
 ## Executive Snapshot
+
+> [!NOTE]
+> The career highlights below summarize **author-declared professional history and portfolio execution**, distinct from the static profile and governance files verified inside this repository.
 
 | Evidence | Scope |
 | :--- | :--- |
@@ -87,21 +91,26 @@ My work connects technical execution with board-level outcomes: cost optimizatio
 
 ---
 
+## Repository Governance & Documentation
+
+This repository serves exclusively as a **GitHub Profile & Executive Portfolio Entrypoint** and account-wide engineering governance specification (no standalone backend, database, or SaaS billing):
+
+- **[Global Development Rules](GLOBAL_DEVELOPMENT_RULES.md)** — Account-wide development authority, `Actions budget-lock mode` (`LOCAL-CERT`), and CI cost governance across `jovfranco-tech/*`.
+- **[Operational Runbook](docs/OPERATIONAL_RUNBOOK.md)** — Profile maintenance, portrait asset integrity verification, and link governance.
+- **[Documentation & Governance Index](docs/README.md)** — Consolidation records and historical branch governance documentation.
+- **[Product State Manifest](ALORIA_PRODUCT_STATE.yaml)** — Canonical `SHOWCASE_PROFILE_CANONICAL` classification and verification contract.
+
+---
+
 ## Resumen en Español
 
 **Jovan Franco — Líder Regional de Transformación Tecnológica y Sistemas de IA**
 
-Líder senior con más de 15 años de experiencia en infraestructura empresarial, nube, ciberseguridad, resiliencia, gobernanza de IA y transformación tecnológica en 16 países de Latinoamérica. Su trayectoria incluye más de **USD $5.7M en ahorros profesionales documentados**, certificación **PMP®**, Auditor Líder **ISO/IEC 42001** y aproximadamente **1,800 horas de construcción de sistemas asistidos por IA**.
+Líder senior con más de 15 años de experiencia en infraestructura empresarial, nube, ciberseguridad, resiliencia, gobernanza de IA y transformación tecnológica en 16 países de Latinoamérica. Su trayectoria (métricas profesionales declaradas por el autor) incluye más de **USD $5.7M en ahorros documentados**, certificación **PMP®**, Auditor Líder **ISO/IEC 42001** y más de **1,800 horas de construcción de sistemas nativos de IA**.
+
+Este repositorio presenta el perfil ejecutivo público y aloja las reglas transversales de ingeniería ([`GLOBAL_DEVELOPMENT_RULES.md`](GLOBAL_DEVELOPMENT_RULES.md)) y la documentación operativa ([`docs/README.md`](docs/README.md)) sin desplegar un backend ni servicios comerciales independientes.
 
 - **Portafolio principal**: [Executive AI & IT Leadership Suite](https://github.com/jovfranco-tech/executive-ai-it-leadership-suite-showcase)
-- **Sitio web**: [www.jovanfranco.com](https://www.jovanfranco.com)
+- **Sitio web**: [www.jovanfranco.com](https://www.jovanfranco.com) • [www.jovanfranco.mx](https://www.jovanfranco.mx)
 - **LinkedIn**: [Perfil profesional](https://www.linkedin.com/in/jovan-franco-6467871b/)
-
-## Estado verificado 2026-11-25
-
-Resultado de la consolidación de ramas (solo hechos comprobados en git; no es una certificación ni una medición de producto).
-
-- No hay `package.json` en la raíz de `main`.
-- Archivos de prueba detectados: 0. **Las pruebas no se ejecutaron en esta pasada de consolidación** (sin instalar dependencias) salvo que se indique lo contrario en `docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md`.
-- Ramas anteriores con trabajo propio (incluida la reescritura de README `docs/readme-reconciliation-001`) se conservan como tags `archive/20261125/*`; su contenido no se fusionó por no poder verificarse contra el código.
-- Detalle de la consolidación: `docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md`.
+- **Gobernanza y runbook**: [Reglas Globales](GLOBAL_DEVELOPMENT_RULES.md) • [Documentación](docs/README.md)
