@@ -1,0 +1,50 @@
+schema_version: 1
+application_id: "jovfranco-tech"
+repository: "jovfranco-tech/jovfranco-tech"
+classification: "SHOWCASE_PROFILE_CANONICAL"
+canonical_main_status: "COMPLETE_LOCAL_SCOPE_VERIFIED"
+completion_status: "COMPLETED_100_VERIFIED"
+product_model: "GitHub Profile & Executive Portfolio Entrypoint (no standalone backend, database, or SaaS billing)"
+is_commercial_target: false
+
+scope:
+  primary_surfaces:
+    - "README.md"
+    - "assets/jovan-franco-profile.webp"
+    - "GLOBAL_DEVELOPMENT_RULES.md"
+    - "docs/OPERATIONAL_RUNBOOK.md"
+    - "docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md"
+    - "docs/governance/CONSOLIDATION_RECORD_20261125.md"
+  deployment_policy:
+    vercel_git_deployment_enabled: false
+    github_actions_workflows: 0
+    runtime_dependencies: 0
+    database_required: false
+    saas_billing_required: false
+
+verification:
+  mode: "LOCAL-CERT"
+  test_framework: "node:test (zero external dependencies)"
+  verification_commands:
+    - "npm test"
+    - "npm run lint"
+    - "npm run typecheck"
+    - "npm run build"
+    - "npm run verify"
+  portrait_asset:
+    path: "assets/jovan-franco-profile.webp"
+    format: "RIFF/WEBP"
+    sha256: "e62f901a0aa2589f43a537cd03f00eca61dd403b493682e4b8a66a1c162dceb8"
+
+governance:
+  global_rules_path: "GLOBAL_DEVELOPMENT_RULES.md"
+  operational_runbook_path: "docs/OPERATIONAL_RUNBOOK.md"
+  consolidation_plan_path: "docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md"
+  consolidation_record_path: "docs/governance/CONSOLIDATION_RECORD_20261125.md"
+  reconciled_pr_5:
+    number: 5
+    branch: "docs/readme-reconciliation-001"
+    commit: "ebd323dcd052f4a97370656a407d4bc5b9ed41a3"
+    status: "CLOSED"
+    archive_tag: "archive/20261125/docs/readme-reconciliation-001"
+    resolution: "Reconciled cleanly into Sprint 011 profile closure; executive disclosure and governance links integrated while moving raw consolidation audit footer into docs/governance/CONSOLIDATION_RECORD_20261125.md."

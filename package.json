@@ -1,0 +1,17 @@
+{
+  "name": "jovfranco-tech-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Canonical GitHub Profile & Executive Portfolio Entrypoint for jovfranco-tech with zero-dependency local integrity verification.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/profile-integrity.test.mjs",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "node scripts/typecheck.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build"
+  }
+}
